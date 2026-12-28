@@ -1,9 +1,9 @@
 {
-	"organization": "Wemolab",
+	"organization": "WebMobilityLab",
 	"description": "Structured and versioned research questionnaires without project",
 	"license": "CC BY 4.0",
 	"authors": [
-		"Wemolab",
+		"WebMobilityLab",
 		"PlanEasy"
 	],
 	"questionnaires": [],
