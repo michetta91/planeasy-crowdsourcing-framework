@@ -1,9 +1,9 @@
 {
-	"organization": "Wemolab",
+	"organization": "WebMobilityLab",
 	"description": "SmartUrbanity remote work and coworking survey",
 	"license": "CC BY 4.0",
 	"authors": [
-		"Wemolab",
+		"WebMobilityLab",
 		"PlanEasy"
 	],
 	"questionnaires": [
